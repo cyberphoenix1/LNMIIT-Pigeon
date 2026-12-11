@@ -12,7 +12,7 @@ export default function Login() {
 
   return (
     <div style={{ padding: 24, textAlign: 'center' }}>
-      <h1>LNMIIT Messenger</h1>
+      <h1>Pigeon</h1>
       <p>Sign in with your college Google account</p>
       <button onClick={signIn} style={{ padding: '12px 20px', fontSize: 16 }}>
         Continue with Google
